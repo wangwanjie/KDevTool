@@ -6,6 +6,23 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.2</title>
+            <pubDate>Wed, 02 Dec 2026 12:07:19 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.2</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.2/KDevTool-1.2-arm64.dmg" length="4436260" type="application/octet-stream" sparkle:edSignature="55zOyG25PWgUut3dGC9RIFUlqBVdzps6+JXebMd28wqQgRFZWYV6dBGpHOLZoMOutIw5ItOoIlwJbJbUq/sbDw==" />
+            <description>&lt;h2&gt;KDevTool 1.2&lt;/h2&gt;
+&lt;h3&gt;新增&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;SourceTree 自动分组&lt;/strong&gt;：worktree 模式下，本机装有 SourceTree 时会以 worktree 文件夹名自动创建书签分组，包含主工程与各 Pod 仓库（默认开启，可在 Worktree 设置中关闭）。SourceTree 正在运行时会先退出，写入后自动在后台重新打开。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;完成后自动打开终端&lt;/strong&gt;：可选择执行完成后自动打开 iTerm（主工程与 Pod 分 tab）或系统终端，默认不打开。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;worktree 存放位置&lt;/strong&gt;：可选择 worktree 的存放目录，并自定义顶层文件夹名称（支持 {project}、{branch} 占位符）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;pod 后置命令&lt;/strong&gt;：可配置 pod 完成后自动执行的自定义命令。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;优化&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Pod 选择列表改为按 Podfile.lock 列出工程实际使用的 Pod，未使用的 Pod 可按需展开。&lt;/li&gt;&lt;li&gt;worktree 路径预览完整显示并支持一键复制。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;修复&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;修复 worktree 模式在部分机器上频繁报错的问题。&lt;/li&gt;&lt;li&gt;子进程改为读取登录 shell 的环境变量（ssh-agent、代理、Ruby 等），解决部分机器上 git / pod 找不到或认证失败；命令失败时附带常见环境问题的处理提示。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Thu, 12 Nov 2026 17:05:10 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.1.1</link>
