@@ -6,6 +6,21 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.4</title>
+            <pubDate>Tue, 08 Dec 2026 10:29:47 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.4</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.4/KDevTool-1.4-arm64.dmg" length="4540064" type="application/octet-stream" sparkle:edSignature="jbrGFSW+rMB3lNP4GI4jj2U93o+RS3lDVqsWdEzbhPOS5/V9dDm1QAJ6gkZrKYBi7Ls1WLk37PdZr2afyWX7BA==" />
+            <description>&lt;h2&gt;KDevTool 1.4&lt;/h2&gt;
+&lt;h3&gt;新增&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;同一工程可在多个标签中打开&lt;/strong&gt;：适合同一工程并行跑不同分支 / worktree；非 worktree 模式下多个标签操作同一工程目录时会提醒可能冲突。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;优化&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;多标签切换更流畅：日志视图按标签缓存，并改为增量渲染，不再在切换时整体重绘。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.3</title>
             <pubDate>Mon, 07 Dec 2026 17:35:28 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.3</link>
