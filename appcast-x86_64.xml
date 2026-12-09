@@ -6,6 +6,22 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.5</title>
+            <pubDate>Wed, 09 Dec 2026 20:13:01 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.5</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.5/KDevTool-1.5-x86_64.dmg" length="4726522" type="application/octet-stream" sparkle:edSignature="Jr4tlAeNWwInYli2zqTquII6ELkRvbZEAK71QZvWd8/+ZPa8VQkUVGO5pFOCr7sjbQP5iasIRQArjtPIvkJWCQ==" />
+            <description>&lt;h2&gt;KDevTool 1.5&lt;/h2&gt;
+&lt;h3&gt;新增&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;诊断包&lt;/strong&gt;：遇到问题时可通过菜单「KDevTool › 导出诊断包…」（或设置 › 诊断）导出 zip 发给开发者排查。包含系统与工具环境、终端环境对比、git 配置、代理与网络连通性测试、相关进程、工程状态、各标签日志与历史执行记录，账号密码、token 等敏感信息自动脱敏。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;诊断模式&lt;/strong&gt;：开启后 git / pod 输出详细日志（git trace、curl 连接信息），用于排查网络、代理类问题。&lt;/li&gt;&lt;li&gt;所有外部命令的执行记录与每次执行的完整日志持久保存在 `~/Library/Logs/KDevTool`；git 锁冲突时自动记录占用锁的进程等现场。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;修复&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;远端存在仅大小写不同的分支时拉取代码失败&lt;/strong&gt;：macOS 默认不区分大小写，此前会反复报「.lock: File exists」锁冲突，重试多次仍失败。现在会自动清理本地冲突的远端跟踪分支，并跳过无法同时保存的远端分支继续执行。&lt;/li&gt;&lt;li&gt;减少 git 锁冲突：工具执行 git 时关闭 git 的后台自动维护，避免与后续的切换分支、创建 worktree 抢锁。&lt;/li&gt;&lt;li&gt;锁冲突提示更准确：锁文件已不存在时不再提示手动删除 .lock 文件。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;优化&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;网络类失败（curl 18、early EOF、RPC failed 等）给出排查提示。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Tue, 08 Dec 2026 10:29:47 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.4</link>
