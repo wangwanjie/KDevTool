@@ -6,6 +6,21 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.6</title>
+            <pubDate>Thu, 10 Dec 2026 23:44:42 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.6</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.6/KDevTool-1.6-arm64.dmg" length="3097669" type="application/octet-stream" sparkle:edSignature="v6ftWTAJcn0mE7PAw5oLAcIPQ/yBQTmUuvPexbE/w2UkacK6kHRL1MhqjD/9e1gfnnvp8D/WZjTB8qZyJjYdDQ==" />
+            <description>&lt;h2&gt;KDevTool 1.6&lt;/h2&gt;
+&lt;h3&gt;修复&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Podfile 中跨多行书写的 pod 声明处理错误&lt;/strong&gt;：形如 `pod 'X',` 换行再写 `:git =&amp;gt; ...`、`:branch =&amp;gt; ...` 的声明，此前只识别第一行，会漏掉仓库地址等选项；改写为本地路径时只注释第一行，留下的续行导致 Podfile 语法错误、pod 执行失败。现在会完整识别并注释整条声明。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;取消执行后迟迟停不下来&lt;/strong&gt;：取消时只结束了 pod / git 本身，它们拉起的 git clone 等子进程仍在运行，要等其自然结束才能真正停止。现在会连同子进程一起结束。&lt;/li&gt;&lt;li&gt;取消执行有时显示为「执行失败」。&lt;/li&gt;&lt;li&gt;执行结束后 Scheme 列表被清空，编译的 Scheme 选择器只剩默认项。&lt;/li&gt;&lt;li&gt;「只 Pod」「Pod + 编译」模式的确认弹窗仍按完整流程展示，编译等信息与实际执行不符。&lt;/li&gt;&lt;li&gt;关闭唯一的空白标签后再打开工程，下次启动不会恢复该标签。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Worktree 管理中移除 SourceTree 分组、删除 worktree 后看不到结果且窗口无法操作&lt;/strong&gt;：结果提示被挡在 Worktree 管理窗口背后，窗口随之卡住，只能等待或重启。现在提示直接显示在 Worktree 管理窗口中。&lt;/li&gt;&lt;li&gt;删除 worktree、移除 SourceTree 分组完成后的提示标题显示为「已生成」。&lt;/li&gt;&lt;li&gt;编译日志中文件名含 error 的行被误标为错误。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;优化&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;底部执行栏：窗口较窄时按钮不再被截断，状态文字放不下时单独显示一行；参数有问题无法执行时，直接显示原因。&lt;/li&gt;&lt;li&gt;编译等大量输出时内存占用更低。&lt;/li&gt;&lt;li&gt;设置中「当前 PATH」显示包含额外 PATH 的实际值。&lt;/li&gt;&lt;li&gt;全新的 App 图标，安装盘带安装引导背景。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.5</title>
             <pubDate>Wed, 09 Dec 2026 20:13:00 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.5</link>
