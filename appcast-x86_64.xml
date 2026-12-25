@@ -6,6 +6,20 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.7</title>
+            <pubDate>Fri, 25 Dec 2026 10:08:51 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.7</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.7/KDevTool-1.7-x86_64.dmg" length="3291699" type="application/octet-stream" sparkle:edSignature="GMWknGqsVgWII0rHy9fwC7AwuY/GsF4hFsEmYkDS0XhnQkobuaIWPMhWBJmsRC5+LmwAZf//HjAF39s5ZlV7BA==" />
+            <description>&lt;h2&gt;KDevTool 1.7&lt;/h2&gt;
+&lt;h3&gt;新增&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;支持 MCP 接入&lt;/strong&gt;：Claude Code 等本机 AI 客户端可以通过 MCP 查询工程、发起与取消执行、查看状态与日志、删除 worktree。默认关闭，在「设置 › MCP」中开启后，点击「复制 Claude Code 命令」或「复制 JSON 配置」即可接入。&lt;/li&gt;&lt;li&gt;执行在带「MCP」标记的独立标签中进行，不切换当前标签；传入的参数只用于本次执行，不覆盖工程保存的参数。&lt;/li&gt;&lt;li&gt;只监听本机，每个请求都需要访问令牌，且只能操作在 KDevTool 中打开过的工程。&lt;/li&gt;&lt;li&gt;清除未提交修改、强制删除 worktree 默认禁止，需在设置中单独允许。&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;优化&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;标签上显示 worktree 的目标分支&lt;/strong&gt;：worktree 模式下标签显示目标分支，而不是原工程目录的分支；执行期间分支名保持显示，当前步骤移到工程名右侧，便于区分同一工程的多个标签。&lt;/li&gt;&lt;li&gt;导出诊断包时隐藏 MCP 访问令牌等凭据类设置。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.6</title>
             <pubDate>Thu, 10 Dec 2026 23:44:43 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.6</link>
