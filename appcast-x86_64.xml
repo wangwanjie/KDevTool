@@ -6,6 +6,18 @@
         <description>KDevTool release feed.</description>
         <language>en</language>
         <item>
+            <title>1.8</title>
+            <pubDate>Thu, 31 Dec 2026 08:59:18 +0800</pubDate>
+            <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.8</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/wangwanjie/KDevTool/releases/download/v1.8/KDevTool-1.8-x86_64.dmg" length="3311330" type="application/octet-stream" sparkle:edSignature="1VhIfkkrVadiAXXVFq7wEdSPfEkz5opsbOzQIFM2a1TZl07C8RRDLGUOd1gl4Gv5UfuMyv03BTTA1j73LnEhBQ==" />
+            <description>&lt;h2&gt;KDevTool 1.8&lt;/h2&gt;
+&lt;h3&gt;新增&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;自动在 GitXium 中创建分组&lt;/strong&gt;：worktree 模式下，可以把主工程与各 Pod 仓库自动加入 GitXium 首页的同名分组，默认开启，与 SourceTree 分组互相独立。需要 GitXium 0.3.4 或更高版本，GitXium 运行中也可直接生效。&lt;/li&gt;&lt;li&gt;同名分组已存在时只补充缺少的仓库，已在其他分组中的仓库保持不变。&lt;/li&gt;&lt;li&gt;创建失败只记录警告，不会中断执行流程。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;从 GitXium 移除分组&lt;/strong&gt;：在 Worktree 管理中可以移除 worktree 对应的 GitXium 分组，只移除列表中的记录，不删除磁盘上的仓库。&lt;/li&gt;&lt;li&gt;通过 MCP 发起执行时，可以用 `gitxium_group` 参数指定是否创建 GitXium 分组，默认不创建。&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>1.7</title>
             <pubDate>Fri, 25 Dec 2026 10:08:51 +0800</pubDate>
             <link>https://github.com/wangwanjie/KDevTool/releases/tag/v1.7</link>
